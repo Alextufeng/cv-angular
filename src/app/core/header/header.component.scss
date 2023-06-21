@@ -1,0 +1,69 @@
+@import "src/styles/class.scss";
+
+:host {
+  width: 100%;
+  background-image: var(--hero-bg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  color: var(--white);
+
+  &::after {
+    content: "";
+    display: block;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background-color: var(--shadow-bg);
+  }
+}
+
+.hero {
+  z-index: 1;
+  position: relative;
+  padding: 4rem;
+  display: flex;
+}
+
+.hero-content {
+  display: flex;
+  flex-flow: row wrap;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.hero-title {
+  width: 50%;
+
+  & h1 {
+    @extend %hero-style;
+
+    & span {
+      @extend %hero-title-style;
+    }
+  }
+
+  & h3 {
+    //padding-left: 4rem;
+    text-align: center;
+    @extend %title-4-style;
+  }
+
+  & p {
+    padding: 4rem;
+    @extend %p-style;
+    color: var(--grey-p);
+  }
+}
+
+.hero-image {
+  width: 50%;
+  height: auto;
+  object-fit: contain;
+}

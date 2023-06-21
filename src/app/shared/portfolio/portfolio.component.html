@@ -1,0 +1,13 @@
+<div class="wrapper">
+  <div class="title">
+    <h2>My portfolio</h2>
+    <p>
+      Some of these applications are not fully implemented, but you should
+      understand that these are educational projects. Enjoy your viewing)
+    </p>
+  </div>
+  <app-portfolio-item
+    *ngFor="let item of portfolioList"
+    [portfolioItem]="item"
+  ></app-portfolio-item>
+</div>

@@ -1,0 +1,28 @@
+@import "src/styles/class.scss";
+
+.wrapper {
+  padding: 4rem;
+  flex-flow: row wrap;
+  justify-content: center;
+  gap: 4rem;
+}
+
+.title {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  text-align: center;
+
+  & h2 {
+    @extend %title-2-style;
+    color: var(--black);
+  }
+
+  & p {
+    padding: 0 4rem;
+    @extend %p-style;
+    color: var(--dark-grey);
+  }
+}

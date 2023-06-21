@@ -1,0 +1,45 @@
+@import "src/styles/mixins.scss";
+
+%hero-style {
+  @include typography("Roboto", normal, 400, 6.4rem, 120%, var(--white));
+  text-transform: capitalize;
+}
+
+%hero-title-style {
+  @include typography("Roboto", normal, 700, 6.4rem, 120%, var(--white));
+}
+
+%title-1-style {
+  @include typography("Roboto", normal, 500, 5.8rem, 120%, var(--white));
+}
+
+%title-2-style {
+  @include typography("Roboto", normal, 400, 4.8rem, 120%, var(--white));
+}
+
+%title-3-style {
+  @include typography("Roboto", normal, 600, 4.2rem, 120%, var(--white));
+}
+
+%title-4-style {
+  @include typography("Roboto", normal, 500, 2.4rem, 120%, var(--white));
+}
+
+%title-5-style {
+  @include typography("Roboto", normal, 500, 2rem, 120%, var(--white));
+}
+
+%title-6-style {
+  @include typography("Roboto", normal, 600, 1.8rem, 150%, var(--white));
+}
+
+%p-style {
+  @include typography("Roboto", normal, 400, 2rem, 3rem, var(--white));
+}
+
+.wrapper {
+  max-width: 102.4rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
