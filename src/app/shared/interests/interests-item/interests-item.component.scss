@@ -1,0 +1,136 @@
+@import "src/styles/class.scss";
+
+:host {
+  position: relative;
+  background-color: var(--white);
+  width: 80%;
+  box-shadow: var(--shadow-item);
+  height: 70%;
+  transition: all 0.4s;
+  z-index: 1;
+
+  &::before {
+    content: "";
+    display: block;
+    position: absolute;
+    width: 100%;
+    height: 12%;
+    bottom: 0;
+    left: 0;
+    background-color: var(--shadow-bg);
+    z-index: 1;
+  }
+
+  &::after {
+    content: "";
+    display: block;
+    position: absolute;
+    width: 100%;
+    height: 12%;
+    top: 0;
+    left: 0;
+    background-color: var(--shadow-bg);
+  }
+
+  /* &:hover {
+    transform: scale(1.04);
+  } */
+}
+
+.item {
+  padding: 0.4rem 1rem;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-end;
+  position: relative;
+  overflow: hidden;
+}
+
+.item-title,
+.item-desc {
+  z-index: 1;
+  @extend %title-4-style;
+}
+
+.item-title {
+  width: 100%;
+  display: flex;
+  flex-flow: row nowrap;
+  justify-content: space-between;
+  align-items: center;
+  text-transform: capitalize;
+}
+
+.item-desc {
+  @extend %p-style;
+}
+
+.title-icon {
+  width: 4.8rem;
+  height: 4.8rem;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+
+  &_read {
+    background-image: var(--read-icon);
+  }
+
+  &_travel {
+    background-image: var(--travel-icon);
+  }
+
+  &_movie {
+    background-image: var(--movie-icon);
+  }
+
+  &_art {
+    background-image: var(--art-icon);
+  }
+  &_sport {
+    background-image: var(--sport-icon);
+  }
+}
+
+.item-image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+
+  &_read {
+    width: 140%;
+    height: 120%;
+    left: -20%;
+    background-image: var(--read-bg);
+  }
+
+  &_travel {
+    width: 120%;
+    height: 100%;
+    background-image: var(--travel-bg);
+  }
+
+  &_movie {
+    width: 100%;
+    height: 100%;
+    background-image: var(--movie-bg);
+  }
+
+  &_art {
+    width: 100%;
+    height: 100%;
+    background-image: var(--art-bg);
+  }
+  &_sport {
+    width: 120%;
+    height: 120%;
+    left: -10%;
+    background-image: var(--sport-bg);
+  }
+}

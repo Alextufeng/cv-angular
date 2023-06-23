@@ -1,0 +1,28 @@
+<div class="item">
+  <div class="item-title">
+    <figure
+      class="title-icon"
+      [ngClass]="{
+        'title-icon_read': read,
+        'title-icon_travel': travel,
+        'title-icon_movie': movie,
+        'title-icon_art': art,
+        'title-icon_sport': sport
+      }"
+    ></figure>
+    <h2>{{ title }}</h2>
+  </div>
+  <figure
+    class="item-image"
+    [ngClass]="{
+      'item-image_read': read,
+      'item-image_travel': travel,
+      'item-image_movie': movie,
+      'item-image_art': art,
+      'item-image_sport': sport
+    }"
+  ></figure>
+  <div class="item-desc">
+    <p>{{ about }}</p>
+  </div>
+</div>

@@ -1,3 +1,16 @@
 :root {
-  --hero-bg: url("~src/assets/images/IMG_20220722_102451.jpg");
+  --hero-bg: url("~src/assets/bg-images/hero-bg.jpg");
+  --interests-bg: url("~src/assets/bg-images/interests-bg.jpg");
+
+  --read-icon: url("~src/assets/icons/read.svg");
+  --travel-icon: url("~src/assets/icons/travel.svg");
+  --movie-icon: url("~src/assets/icons/movie.svg");
+  --art-icon: url("~src/assets/icons/art.svg");
+  --sport-icon: url("~src/assets/icons/sport.svg");
+
+  --read-bg: url("~src/assets/interests/read.jpg");
+  --travel-bg: url("~src/assets/interests/travel.jpg");
+  --movie-bg: url("~src/assets/interests/movie.jpg");
+  --art-bg: url("~src/assets/interests/art.jpg");
+  --sport-bg: url("~src/assets/interests/sport.jpg");
 }

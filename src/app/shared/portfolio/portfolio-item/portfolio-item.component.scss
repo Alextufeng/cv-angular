@@ -11,7 +11,7 @@
     transform: scale(1.04);
 
     & .item-desc {
-      top: 0%;
+      top: 0;
     }
   }
 }
@@ -26,7 +26,7 @@
 
 img {
   position: absolute;
-  object-fit: fill;
+  object-fit: cover;
   top: 0;
   left: 0;
   width: 200%;
