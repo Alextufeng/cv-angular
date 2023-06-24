@@ -6,9 +6,18 @@
       understand that these are educational projects. Enjoy your viewing)
     </p>
   </div>
-  <app-interests-item
-    *ngFor="let item of interestsList"
-    [interestsItem]="item"
-    [type]="item.title"
-  ></app-interests-item>
+  <div class="interests-carousel">
+    <i id="left" (click)="left()" class="material-icons"
+      ><span class="material-symbols-rounded"> arrow_circle_left </span></i
+    >
+    <div class="interests-list">
+      <app-interests-item
+        [interestsItem]="item"
+        [type]="item!.title"
+      ></app-interests-item>
+    </div>
+    <i id="right" (click)="right()" class="material-icons"
+      ><span class="material-symbols-rounded"> arrow_circle_right </span></i
+    >
+  </div>
 </div>

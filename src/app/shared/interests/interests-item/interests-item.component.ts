@@ -1,22 +1,33 @@
-import { Component, Input, OnInit } from '@angular/core';
+import {
+  ChangeDetectionStrategy,
+  ChangeDetectorRef,
+  Component,
+  ContentChild,
+  EventEmitter,
+  Input,
+  OnInit,
+  Output,
+  inject,
+} from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { InterestsItem } from '../models/models';
+import { InterestsService } from '../services/interests.service';
+import { InterestsComponent } from '../interests.component';
 
 @Component({
   selector: 'app-interests-item',
   standalone: true,
-  imports: [CommonModule],
+  imports: [CommonModule, InterestsComponent],
   templateUrl: './interests-item.component.html',
   styleUrls: ['./interests-item.component.scss'],
 })
 export class InterestsItemComponent implements OnInit {
-  @Input() public interestsItem!: InterestsItem;
-
+  @Input() public interestsItem?: InterestsItem;
   @Input() type = '';
 
-  public id = '';
+  public id?: number;
 
-  public title = '';
+  public title?: string;
 
   public about = '';
 
@@ -28,7 +39,12 @@ export class InterestsItemComponent implements OnInit {
   public art = false;
   public sport = false;
 
+  private interestsService = inject(InterestsService);
+
+  private cdr = inject(ChangeDetectorRef);
+
   ngOnInit(): void {
+    //this.interestsItem = this.interestsService.item;
     if (this.interestsItem) {
       this.id = this.interestsItem.id;
       this.title = this.interestsItem.title;
@@ -36,6 +52,7 @@ export class InterestsItemComponent implements OnInit {
       this.image = this.interestsItem.image;
     }
     this.setIcon();
+    this.cdr.markForCheck();
   }
 
   private setIcon(): void {

@@ -1,5 +1,5 @@
 export interface InterestsItem {
-  id: string;
+  id: number;
   title: string;
   about: string;
   image: string;
