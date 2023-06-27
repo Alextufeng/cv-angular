@@ -2,17 +2,20 @@ import {
   ChangeDetectionStrategy,
   ChangeDetectorRef,
   Component,
-  DoCheck,
-  EventEmitter,
+  DestroyRef,
   Input,
   OnInit,
   Output,
+  ViewChild,
+  ViewContainerRef,
+  ViewRef,
   inject,
 } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { InterestsItemComponent } from './interests-item/interests-item.component';
 import { InterestsService } from './services/interests.service';
 import { InterestsItem } from './models/models';
+import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 
 @Component({
   selector: 'app-interests',
@@ -23,35 +26,27 @@ import { InterestsItem } from './models/models';
   changeDetection: ChangeDetectionStrategy.Default,
 })
 export class InterestsComponent implements OnInit {
-  @Output() public interestsList: InterestsItem[] = [];
-
-  @Output() public item?: InterestsItem;
-
-  public number?: number;
+  public item?: InterestsItem;
 
   private interestsService = inject(InterestsService);
 
   private cdr = inject(ChangeDetectorRef);
 
-  ngOnInit(): InterestsItem {
-    this.number = this.interestsService.count;
+  private destroyRef = inject(DestroyRef);
+
+  private vr = inject(ViewContainerRef);
+
+  ngOnInit() {
     this.item = this.interestsService.getData();
-    console.log(this.number);
-    this.cdr.detectChanges();
-    return this.item;
   }
 
-  left(): InterestsItem {
+  left(): void {
     this.item = this.interestsService.slidingLeft();
-    console.log(this.item);
-
-    return this.item;
+    this.interestsService.changeItem$.next(this.item);
   }
 
-  right(): InterestsItem {
+  right(): void {
     this.item = this.interestsService.slidingRight();
-    console.log(this.item);
-
-    return this.item;
+    this.interestsService.changeItem$.next(this.item);
   }
 }

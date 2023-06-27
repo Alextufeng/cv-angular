@@ -2,17 +2,16 @@ import {
   ChangeDetectionStrategy,
   ChangeDetectorRef,
   Component,
-  ContentChild,
-  EventEmitter,
+  DestroyRef,
   Input,
   OnInit,
-  Output,
   inject,
 } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { InterestsItem } from '../models/models';
 import { InterestsService } from '../services/interests.service';
 import { InterestsComponent } from '../interests.component';
+import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 
 @Component({
   selector: 'app-interests-item',
@@ -23,17 +22,18 @@ import { InterestsComponent } from '../interests.component';
 })
 export class InterestsItemComponent implements OnInit {
   @Input() public interestsItem?: InterestsItem;
-  @Input() type = '';
+
+  @Input() type?: string;
 
   public id?: number;
 
   public title?: string;
 
-  public about = '';
+  public about?: string;
 
-  public image = '';
+  public image?: string;
 
-  public read = false;
+  public family = false;
   public travel = false;
   public movie = false;
   public art = false;
@@ -43,41 +43,48 @@ export class InterestsItemComponent implements OnInit {
 
   private cdr = inject(ChangeDetectorRef);
 
-  ngOnInit(): void {
-    //this.interestsItem = this.interestsService.item;
-    if (this.interestsItem) {
-      this.id = this.interestsItem.id;
-      this.title = this.interestsItem.title;
-      this.about = this.interestsItem.about;
-      this.image = this.interestsItem.image;
-    }
-    this.setIcon();
-    this.cdr.markForCheck();
+  private destroyRef = inject(DestroyRef);
+
+  ngOnInit() {
+    this.interestsService.changeItem$
+      .pipe(takeUntilDestroyed(this.destroyRef))
+      .subscribe((item) => {
+        this.interestsItem = item;
+        if (this.interestsItem) {
+          this.id = this.interestsItem.id;
+          this.title = this.interestsItem.title;
+          this.about = this.interestsItem.about;
+          this.image = this.interestsItem.image;
+        }
+        this.setIcon();
+        this.cdr.markForCheck();
+      });
   }
 
   private setIcon(): void {
-    switch (this.type) {
-      case 'read':
-        this.read = true;
+    switch (this.interestsItem?.title) {
+      case 'family':
+        this.travel = this.movie = this.art = this.sport = false;
+        this.family = true;
         break;
       case 'travel':
+        this.family = this.movie = this.art = this.sport = false;
         this.travel = true;
         break;
       case 'movie':
+        this.family = this.travel = this.art = this.sport = false;
         this.movie = true;
         break;
       case 'art':
+        this.family = this.travel = this.movie = this.sport = false;
         this.art = true;
         break;
       case 'sport':
+        this.family = this.travel = this.movie = this.art = false;
         this.sport = true;
         break;
       default:
-        this.read = false;
-        this.travel = false;
-        this.movie = false;
-        this.art = false;
-        this.sport = false;
+        this.family = this.travel = this.movie = this.art = this.sport = false;
     }
   }
 }

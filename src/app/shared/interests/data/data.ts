@@ -1,32 +1,32 @@
 export const INTERESTS_DATA = [
   {
     id: 1,
-    title: 'read',
-    about: 'shelter page',
-    image: 'assets/interests/read.jpg',
+    title: 'family',
+    about: 'I prefer spending my time with my family.',
+    image: 'src/assets/interests/read.jpg',
   },
   {
     id: 2,
     title: 'travel',
-    about: 'shelter page',
+    about: 'Yeah, I love traveling!',
     image: 'assets/interests/travel.jpg',
   },
   {
     id: 3,
     title: 'movie',
-    about: 'shelter page',
+    about: 'To have a rest, I like to go to the cinema.',
     image: 'assets/interests/movie.jpg',
   },
   {
     id: 4,
     title: 'art',
-    about: 'shelter page',
+    about: 'It is my hobbies)',
     image: 'assets/interests/art.jpg',
   },
   {
     id: 5,
     title: 'sport',
-    about: 'shelter page',
+    about: 'To be in good shape)',
     image: 'assets/interests/sport.jpg',
   },
 ];

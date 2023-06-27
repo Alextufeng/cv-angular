@@ -1,16 +1,21 @@
 :root {
   --hero-bg: url("~src/assets/bg-images/hero-bg.jpg");
   --interests-bg: url("~src/assets/bg-images/interests-bg.jpg");
+  --skills-bg: url("~src/assets/bg-images/skills-bg.jpg");
 
-  --read-icon: url("~src/assets/icons/read.svg");
+  --family-icon: url("~src/assets/icons/family.svg");
   --travel-icon: url("~src/assets/icons/travel.svg");
+  --car-icon: url("~src/assets/icons/car.svg");
   --movie-icon: url("~src/assets/icons/movie.svg");
   --art-icon: url("~src/assets/icons/art.svg");
   --sport-icon: url("~src/assets/icons/sport.svg");
 
-  --read-bg: url("~src/assets/interests/read.jpg");
+  --family-bg: url("~src/assets/interests/family.jpg");
   --travel-bg: url("~src/assets/interests/travel.jpg");
   --movie-bg: url("~src/assets/interests/movie.jpg");
   --art-bg: url("~src/assets/interests/art.jpg");
   --sport-bg: url("~src/assets/interests/sport.jpg");
+
+  --english: url("~src/assets/education/ef-set.svg");
+  --school: url("~src/assets/education/rs-school.png");
 }

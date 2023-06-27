@@ -3,9 +3,9 @@
 :host {
   position: relative;
   background-color: var(--white);
-  width: 80%;
+  width: 100%;
   box-shadow: var(--shadow-item);
-  height: 70%;
+  height: 100%;
   transition: all 0.4s;
   z-index: 1;
 
@@ -31,14 +31,10 @@
     left: 0;
     background-color: var(--shadow-bg);
   }
-
-  /* &:hover {
-    transform: scale(1.04);
-  } */
 }
 
 .item {
-  padding: 0.4rem 1rem;
+  padding: 0 2rem;
   width: 100%;
   height: 100%;
   display: flex;
@@ -51,6 +47,7 @@
 
 .item-title,
 .item-desc {
+  height: 12%;
   z-index: 1;
   @extend %title-4-style;
 }
@@ -66,21 +63,24 @@
 
 .item-desc {
   @extend %p-style;
+  display: flex;
+  flex-flow: row nowrap;
+  align-items: center;
 }
 
 .title-icon {
-  width: 4.8rem;
-  height: 4.8rem;
+  width: 5.4rem;
+  height: 5.4rem;
   background-position: center;
   background-repeat: no-repeat;
-  background-size: cover;
+  background-size: contain;
 
-  &_read {
-    background-image: var(--read-icon);
+  &_family {
+    background-image: var(--family-icon);
   }
 
   &_travel {
-    background-image: var(--travel-icon);
+    background-image: var(--car-icon);
   }
 
   &_movie {
@@ -103,11 +103,11 @@
   background-repeat: no-repeat;
   background-size: cover;
 
-  &_read {
+  &_family {
     width: 140%;
     height: 120%;
     left: -20%;
-    background-image: var(--read-bg);
+    background-image: var(--family-bg);
   }
 
   &_travel {
@@ -129,7 +129,7 @@
   }
   &_sport {
     width: 120%;
-    height: 120%;
+    height: 110%;
     left: -10%;
     background-image: var(--sport-bg);
   }

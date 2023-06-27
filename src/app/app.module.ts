@@ -8,6 +8,8 @@ import { FooterComponent } from './core/footer/footer.component';
 import { BrowserAnimationsModule } from '@angular/platform-browser/animations';
 import { PortfolioComponent } from './shared/portfolio/portfolio.component';
 import { InterestsComponent } from './shared/interests/interests.component';
+import { SkillsComponent } from './shared/skills/skills.component';
+import { EducationComponent } from './shared/education/education.component';
 
 @NgModule({
   declarations: [AppComponent],
@@ -17,6 +19,8 @@ import { InterestsComponent } from './shared/interests/interests.component';
     HeaderComponent,
     FooterComponent,
     BrowserAnimationsModule,
+    EducationComponent,
+    SkillsComponent,
     PortfolioComponent,
     InterestsComponent,
   ],
