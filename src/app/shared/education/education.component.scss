@@ -56,11 +56,16 @@
 .item {
   width: 100%;
   padding: 2rem;
+  margin-bottom: 2rem;
   display: flex;
   justify-content: space-between;
   border-bottom: 1px solid var(--grey-p);
-  //border-radius: 2rem;
+  border-left: 1px solid var(--grey-p);
   cursor: default;
+
+  &:hover {
+    background-color: var(--white);
+  }
 
   .item-content {
     flex: 1;
