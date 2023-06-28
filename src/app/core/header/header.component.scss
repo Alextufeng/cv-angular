@@ -67,7 +67,6 @@
   width: 50%;
   height: auto;
   object-fit: contain;
-  //box-shadow: var(--shadow-white-item);
 }
 
 @media (max-width: 768px) {
@@ -97,7 +96,13 @@
     & p {
       padding: 0rem;
       font-size: 1.6rem;
+      line-height: 2.4rem;
       text-align: center;
+      text-indent: 0rem;
     }
+  }
+
+  .hero-image {
+    width: 80%;
   }
 }
