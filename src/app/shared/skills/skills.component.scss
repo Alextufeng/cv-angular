@@ -24,7 +24,6 @@
 }
 
 .wrapper {
-  padding: 4rem;
   display: flex;
   flex-flow: row wrap;
   justify-content: center;
@@ -128,4 +127,42 @@ figure {
 
 .angular {
   background-image: var(--angular);
+}
+
+.skill-content {
+  gap: 2rem;
+}
+
+@media (max-width: 768px) {
+  .wrapper {
+    gap: 2rem;
+  }
+
+  .title {
+    & h2 {
+      font-size: 3.6rem;
+    }
+
+    & p {
+      padding: 0;
+      font-size: 1.6rem;
+      line-height: 2rem;
+    }
+  }
+
+  .skill-content {
+    gap: 1rem;
+    font-size: 1.4rem;
+    letter-spacing: 0rem;
+  }
+
+  .skill-item {
+    padding: 0.2rem 0.4rem;
+    gap: 1rem;
+  }
+
+  figure {
+    width: 2rem;
+    height: 2rem;
+  }
 }

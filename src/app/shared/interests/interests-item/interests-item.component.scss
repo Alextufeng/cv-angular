@@ -134,3 +134,22 @@
     background-image: var(--sport-bg);
   }
 }
+
+@media (max-width: 768px) {
+  .title-icon {
+    width: 2rem;
+    height: 2rem;
+  }
+
+  .item {
+    padding: 0 1rem;
+  }
+
+  .item-title {
+    font-size: 1.2rem;
+  }
+
+  .item-desc {
+    font-size: 1rem;
+  }
+}

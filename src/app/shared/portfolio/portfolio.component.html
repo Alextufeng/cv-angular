@@ -6,8 +6,10 @@
       understand that these are educational projects. Enjoy your viewing!
     </p>
   </div>
-  <app-portfolio-item
-    *ngFor="let item of portfolioList"
-    [portfolioItem]="item"
-  ></app-portfolio-item>
+  <div class="portfolio-content">
+    <app-portfolio-item
+      *ngFor="let item of portfolioList"
+      [portfolioItem]="item"
+    ></app-portfolio-item>
+  </div>
 </div>

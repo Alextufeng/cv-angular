@@ -81,3 +81,19 @@ textarea,
 select {
   font: inherit;
 }
+
+.wrapper {
+  padding: 4rem;
+  max-width: 102.4rem;
+  display: flex;
+  flex-flow: row wrap;
+  flex-direction: column;
+  align-items: center;
+}
+
+@media (max-width: 768px) {
+  .wrapper {
+    padding: 2rem;
+    gap: 1rem;
+  }
+}

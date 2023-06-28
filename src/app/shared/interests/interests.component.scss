@@ -24,7 +24,6 @@
 }
 
 .wrapper {
-  padding: 4rem;
   flex-flow: row wrap;
   justify-content: center;
   gap: 4rem;
@@ -92,4 +91,50 @@
   width: 80%;
   height: 60rem;
   position: relative;
+}
+
+@media (max-width: 768px) {
+  .title {
+    & h2 {
+      font-size: 3.6rem;
+    }
+
+    & p {
+      padding: 0;
+      font-size: 1.6rem;
+    }
+  }
+
+  .material-symbols-rounded {
+    font-size: 2rem;
+  }
+
+  .interests-carousel,
+  .interests-list {
+    height: 40rem;
+  }
+}
+
+@media (max-width: 568px) {
+  .wrapper {
+    gap: 2rem;
+  }
+
+  .title {
+    & h2 {
+      font-size: 3.6rem;
+    }
+
+    & p {
+      padding: 0;
+      font-size: 1.6rem;
+      line-height: 2rem;
+    }
+  }
+
+  .interests-carousel,
+  .interests-list {
+    gap: 1rem;
+    height: 20rem;
+  }
 }

@@ -1,7 +1,7 @@
 @import "src/styles/class.scss";
 
 .wrapper {
-  padding: 4rem;
+  //padding: 4rem;
   display: flex;
   flex-flow: row wrap;
   justify-content: center;
@@ -117,5 +117,87 @@
   span {
     font-size: 6rem;
     color: var(--grey-p);
+  }
+}
+
+@media (max-width: 768px) {
+  .wrapper {
+    gap: 2rem;
+  }
+
+  .title {
+    & h2 {
+      font-size: 3.6rem;
+    }
+
+    & p {
+      padding: 0;
+      font-size: 1.6rem;
+      line-height: 2rem;
+    }
+  }
+
+  .rsschool,
+  .efset {
+    width: 8rem;
+    height: 4rem;
+  }
+
+  .item {
+    padding: 1rem;
+    margin-bottom: 1rem;
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-around;
+
+    & .item-title {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+
+      & .material-symbols-outlined {
+        font-size: 2rem;
+      }
+    }
+
+    & h3 {
+      font-size: 1.6rem;
+    }
+
+    & p {
+      font-size: 1.2rem;
+      text-align: center;
+
+      & span {
+        display: none;
+      }
+    }
+  }
+}
+
+@media (max-width: 424px) {
+  .item {
+    padding: 0.4rem;
+    margin-bottom: 1rem;
+
+    & .item-title {
+      gap: 0.4rem;
+
+      & .material-symbols-outlined {
+        font-size: 1.6rem;
+      }
+    }
+
+    & h3 {
+      font-size: 1.2rem;
+    }
+
+    & p {
+      font-size: 1rem;
+
+      & span {
+        display: none;
+      }
+    }
   }
 }

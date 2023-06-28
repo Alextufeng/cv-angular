@@ -2,9 +2,9 @@
 
 :host {
   background-color: var(--white);
-  min-width: 30%;
+  width: 30%;
   box-shadow: var(--shadow-item);
-  height: 18rem;
+  height: 16rem;
   transition: all 0.4s;
 
   &:hover {
@@ -29,7 +29,7 @@ img {
   object-fit: cover;
   top: 0;
   left: 0;
-  width: 200%;
+  width: 100%;
   height: auto;
 }
 
@@ -61,4 +61,30 @@ img {
   justify-content: center;
   align-items: center;
   transition: all 0.4s;
+}
+
+@media (max-width: 768px) {
+  :host {
+    height: 12rem;
+    width: 40%;
+  }
+
+  .item-title,
+  .item-desc {
+    font-size: 1.2rem;
+    padding: 0 0.4rem;
+  }
+}
+
+@media (max-width: 464px) {
+  :host {
+    height: 8rem;
+    width: 42%;
+  }
+
+  .item-title,
+  .item-desc {
+    font-size: 1rem;
+    padding: 0 0.2rem;
+  }
 }
