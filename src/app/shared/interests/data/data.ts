@@ -13,9 +13,9 @@ export const INTERESTS_DATA = [
   },
   {
     id: 3,
-    title: 'movie',
-    about: 'To have a rest, I like to go to the cinema.',
-    image: 'assets/interests/movie.jpg',
+    title: 'tattoo',
+    about: 'Yes, I’m the artist, who made this tattoo)',
+    image: 'assets/interests/tattoo.jpg',
   },
   {
     id: 4,

@@ -35,7 +35,7 @@ export class InterestsItemComponent implements OnInit {
 
   public family = false;
   public travel = false;
-  public movie = false;
+  public tattoo = false;
   public art = false;
   public sport = false;
 
@@ -64,27 +64,27 @@ export class InterestsItemComponent implements OnInit {
   private setIcon(): void {
     switch (this.interestsItem?.title) {
       case 'family':
-        this.travel = this.movie = this.art = this.sport = false;
+        this.travel = this.tattoo = this.art = this.sport = false;
         this.family = true;
         break;
       case 'travel':
-        this.family = this.movie = this.art = this.sport = false;
+        this.family = this.tattoo = this.art = this.sport = false;
         this.travel = true;
         break;
-      case 'movie':
+      case 'tattoo':
         this.family = this.travel = this.art = this.sport = false;
-        this.movie = true;
+        this.tattoo = true;
         break;
       case 'art':
-        this.family = this.travel = this.movie = this.sport = false;
+        this.family = this.travel = this.tattoo = this.sport = false;
         this.art = true;
         break;
       case 'sport':
-        this.family = this.travel = this.movie = this.art = false;
+        this.family = this.travel = this.tattoo = this.art = false;
         this.sport = true;
         break;
       default:
-        this.family = this.travel = this.movie = this.art = this.sport = false;
+        this.family = this.travel = this.tattoo = this.art = this.sport = false;
     }
   }
 }
