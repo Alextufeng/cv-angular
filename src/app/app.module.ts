@@ -10,6 +10,7 @@ import { PortfolioComponent } from './shared/portfolio/portfolio.component';
 import { InterestsComponent } from './shared/interests/interests.component';
 import { SkillsComponent } from './shared/skills/skills.component';
 import { EducationComponent } from './shared/education/education.component';
+import { MatIconModule } from '@angular/material/icon';
 
 @NgModule({
   declarations: [AppComponent],
@@ -23,6 +24,7 @@ import { EducationComponent } from './shared/education/education.component';
     SkillsComponent,
     PortfolioComponent,
     InterestsComponent,
+    MatIconModule
   ],
   providers: [],
   bootstrap: [AppComponent],

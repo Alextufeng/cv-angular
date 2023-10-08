@@ -1,5 +1,8 @@
+@import '@angular/material/prebuilt-themes/deeppurple-amber.css';
 @import url("https://fonts.googleapis.com/css2?family=Roboto&display=swap");
 @import url("https://fonts.googleapis.com/css2?family=Inter&display=swap");
+
+
 
 @font-face {
   font-family: "Roboto";
@@ -51,7 +54,6 @@ app-root {
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  height: 100%;
 }
 
 ul,
@@ -81,3 +83,6 @@ textarea,
 select {
   font: inherit;
 }
+
+html, body { height: 100%; }
+body { margin: 0; font-family: Roboto, "Helvetica Neue", sans-serif; }

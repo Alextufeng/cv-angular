@@ -81,52 +81,9 @@
   }
 }
 
-figure {
+.skill-item__icon {
   width: 4rem;
   height: 4rem;
-  background-repeat: no-repeat;
-  background-position: center;
-  background-size: contain;
-}
-
-.html {
-  background-image: var(--html);
-}
-
-.css {
-  background-image: var(--css);
-}
-
-.scss {
-  background-image: var(--scss);
-}
-
-.js {
-  background-image: var(--js);
-}
-
-.ts {
-  background-image: var(--ts);
-}
-
-.webpack {
-  background-image: var(--webpack);
-}
-
-.git {
-  background-image: var(--git);
-}
-
-.figma {
-  background-image: var(--figma);
-}
-
-.ps {
-  background-image: var(--ps);
-}
-
-.angular {
-  background-image: var(--angular);
 }
 
 .skill-content {
@@ -161,7 +118,7 @@ figure {
     gap: 1rem;
   }
 
-  figure {
+  .skill-item__icon {
     width: 2rem;
     height: 2rem;
   }

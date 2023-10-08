@@ -12,25 +12,23 @@ import { InterestsItem } from '../models/models';
 import { InterestsService } from '../services/interests.service';
 import { InterestsComponent } from '../interests.component';
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
+import { MatIconModule } from '@angular/material/icon';
 
 @Component({
   selector: 'app-interests-item',
   standalone: true,
-  imports: [CommonModule, InterestsComponent],
+  imports: [CommonModule, InterestsComponent, MatIconModule],
   templateUrl: './interests-item.component.html',
   styleUrls: ['./interests-item.component.scss'],
 })
 export class InterestsItemComponent implements OnInit {
   @Input() public interestsItem?: InterestsItem;
-
   @Input() type?: string;
 
   public id?: number;
-
+  public photoIcon?: string;
   public title?: string;
-
   public about?: string;
-
   public image?: string;
 
   public family = false;
@@ -55,6 +53,7 @@ export class InterestsItemComponent implements OnInit {
           this.title = this.interestsItem.title;
           this.about = this.interestsItem.about;
           this.image = this.interestsItem.image;
+          this.photoIcon = this.interestsItem.photoIcon;
         }
         this.setIcon();
         this.cdr.markForCheck();
