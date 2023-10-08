@@ -74,25 +74,6 @@
   background-position: center;
   background-repeat: no-repeat;
   background-size: contain;
-
-  &_family {
-    background-image: var(--family-icon);
-  }
-
-  &_travel {
-    background-image: var(--car-icon);
-  }
-
-  &_tattoo {
-    background-image: var(--tattoo-icon);
-  }
-
-  &_art {
-    background-image: var(--art-icon);
-  }
-  &_sport {
-    background-image: var(--sport-icon);
-  }
 }
 
 .item-image {
