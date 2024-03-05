@@ -1,6 +1,6 @@
 import { Component, OnInit } from '@angular/core';
 import { IconsSingleService } from './core/services/icons-single.service';
-import { angularIcon, cssIcon, figmaIcon, gitHubIcon, htmlIcon, javaScriptIcon, photoShopIcon, scssIcon, typeScriptIcon, webpackIcon } from 'src/assets/icons/skill-icons';
+import { angularIcon, cssIcon, figmaIcon, gitHubIcon, htmlIcon, javaScriptIcon, material, photoShopIcon, scssIcon, taiga, typeScriptIcon, webpackIcon } from 'src/assets/icons/skill-icons';
 import { art, family, sport, tattoo, travel } from 'src/assets/icons/interest-icons';
 
 @Component({
@@ -33,6 +33,8 @@ export class AppComponent implements OnInit {
     this.iconService.add("tattoo", tattoo);
     this.iconService.add("art", art);
     this.iconService.add("sport", sport);
+    this.iconService.add("taiga", taiga);
+    this.iconService.add("material", material);
   }
 
 }
