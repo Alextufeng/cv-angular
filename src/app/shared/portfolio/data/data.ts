@@ -8,11 +8,18 @@ export const PORTFOLIO_DATA = [
   },
   {
     id: '02',
-    title: 'shelter',
-    image: 'assets/screenshots/shelter.jpg',
-    about: 'shelter page',
-    link: 'https://alextufeng.github.io/shelter/pages/main/',
+    title: 'Pest Control',
+    image: 'assets/screenshots/ozoncontrol.jpg',
+    about: 'Ozon Control Page',
+    link: 'https://ozoncontrol.netlify.app/',
   },
+  // {
+  //   id: '02',
+  //   title: 'shelter',
+  //   image: 'assets/screenshots/shelter.jpg',
+  //   about: 'shelter page',
+  //   link: 'https://alextufeng.github.io/shelter/pages/main/',
+  // },
   {
     id: '03',
     title: 'portfolio',
