@@ -8,6 +8,13 @@ export const PORTFOLIO_DATA = [
   },
   {
     id: '02',
+    title: 'Gulf Security',
+    image: 'assets/screenshots/gulfsecurity.jpg',
+    about: 'Gulf Security Page',
+    link: 'https://gulf-security-fr.netlify.app/',
+  },
+  {
+    id: '03',
     title: 'Pest Control',
     image: 'assets/screenshots/ozoncontrol.jpg',
     about: 'Ozon Control Page',
@@ -21,40 +28,40 @@ export const PORTFOLIO_DATA = [
   //   link: 'https://alextufeng.github.io/shelter/pages/main/',
   // },
   {
-    id: '03',
+    id: '04',
     title: 'portfolio',
     image: 'assets/screenshots/portfolio.jpg',
     about: 'portfolio page',
     link: 'https://rolling-scopes-school.github.io/alextufeng-JSFEPRESCHOOL/portfolio/',
   },
   {
-    id: '04',
+    id: '05',
     title: 'Photo Gallery',
     image: 'assets/screenshots/gallery.jpg',
     about: 'Photo Gallery Page',
     link: 'https://rolling-scopes-school.github.io/alextufeng-JSFEPRESCHOOL/js30task2part2/',
   },
   {
-    id: '05',
+    id: '06',
     title: 'Memory Game',
     image: 'assets/screenshots/memory.jpg',
     about: 'Memory Game Page',
     link: 'https://rolling-scopes-school.github.io/alextufeng-JSFEPRESCHOOL/js30task3part2/',
   },
   {
-    id: '06',
+    id: '07',
     title: 'Online Zoo',
     image: 'assets/screenshots/zoo.jpg',
     about: 'Online Zoo Page',
     link: 'https://rolling-scopes-school.github.io/alextufeng-JSFE2022Q3/online-zoo/',
   },
-  {
+  /* {
     id: '07',
     title: 'Virtual Keyboard',
     image: 'assets/screenshots/keyboard.jpg',
     about: 'Virtual Keyboard Page',
     link: 'http://alextufeng.github.io/Virtual-Keyboard/',
-  },
+  }, */
   {
     id: '08',
     title: 'ToDo-List',
