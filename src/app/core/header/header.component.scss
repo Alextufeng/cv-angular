@@ -26,22 +26,18 @@
 .hero {
   z-index: 1;
   position: relative;
-  padding: 4rem;
-  display: flex;
-}
-
-.hero-content {
   display: flex;
   flex-flow: row wrap;
   justify-content: space-around;
   align-items: center;
+  padding: 4rem;
   width: 100%;
 }
 
-.hero-title {
+.hero-content {
   width: 50%;
 
-  & h1 {
+  &-title {
     @extend %hero-style;
 
     & span {
@@ -49,17 +45,25 @@
     }
   }
 
-  & h2 {
-    //padding-left: 4rem;
+  &-subtitle {
     text-align: center;
     @extend %title-4-style;
   }
 
-  & p {
+  &-text {
     padding: 2rem;
     @extend %p-style;
     color: var(--grey-p);
-    text-indent: 1rem;
+
+    &-paragraph {
+      text-indent: 1.6rem;
+      text-align: justify;
+    }
+
+    &-string {
+      color: var(--white);
+      font-weight: 500;
+    }
   }
 }
 
@@ -70,14 +74,14 @@
 }
 
 @media (max-width: 768px) {
-  .wrapper {
+  .hero {
     padding: 2rem;
   }
 
-  .hero-title {
+  .hero-content {
     width: 100%;
 
-    & h1 {
+    &-title {
       font-size: 3rem;
       line-height: 120%;
 
@@ -87,18 +91,17 @@
       }
     }
 
-    & h2 {
+    &-subtitle {
       font-size: 2rem;
       text-align: end;
       margin-bottom: 1rem;
     }
 
-    & p {
+    &-text {
       padding: 0rem;
       font-size: 1.4rem;
       line-height: 2.4rem;
       text-align: center;
-      text-indent: 0rem;
     }
   }
 
