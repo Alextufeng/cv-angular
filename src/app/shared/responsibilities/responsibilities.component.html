@@ -1,0 +1,20 @@
+<div class="wrapper">
+  <div class="title">
+    <h2>{{responsibilitiesData.title}}</h2>
+    <p>{{responsibilitiesData.subtitle}}</p>
+  </div>
+  <div class="content">
+    <div *ngFor="let item of responsibilitiesData.items" class="item">
+      <div class="item-content">
+        <div class="item-title">
+          <i class="material-icons">
+            <span class="material-symbols-outlined">
+              check
+            </span>
+          </i>
+          <h3>{{item}}</h3>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

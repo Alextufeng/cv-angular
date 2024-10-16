@@ -11,6 +11,7 @@ import { InterestsComponent } from './shared/interests/interests.component';
 import { SkillsComponent } from './shared/skills/skills.component';
 import { EducationComponent } from './shared/education/education.component';
 import { MatIconModule } from '@angular/material/icon';
+import { ResponsibilitiesComponent } from './shared/responsibilities/responsibilities.component';
 
 @NgModule({
   declarations: [AppComponent],
@@ -22,6 +23,7 @@ import { MatIconModule } from '@angular/material/icon';
     BrowserAnimationsModule,
     EducationComponent,
     SkillsComponent,
+    ResponsibilitiesComponent,
     PortfolioComponent,
     InterestsComponent,
     MatIconModule
