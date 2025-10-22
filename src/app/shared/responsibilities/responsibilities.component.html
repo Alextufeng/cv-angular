@@ -7,11 +7,7 @@
     <div *ngFor="let item of responsibilitiesData.items" class="item">
       <div class="item-content">
         <div class="item-title">
-          <i class="material-icons">
-            <span class="material-symbols-outlined">
-              check
-            </span>
-          </i>
+          <app-lucide-icon class="item-icon" [iconName]="LucideIcons.CIRCLE_CHECK_BIG"></app-lucide-icon>
           <h3>{{item}}</h3>
         </div>
       </div>

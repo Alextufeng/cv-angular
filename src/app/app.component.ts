@@ -1,40 +1,27 @@
-import { Component, OnInit } from '@angular/core';
-import { IconsSingleService } from './core/services/icons-single.service';
-import { angularIcon, cssIcon, figmaIcon, gitHubIcon, htmlIcon, javaScriptIcon, material, photoShopIcon, scssIcon, taiga, typeScriptIcon, webpackIcon } from 'src/assets/icons/skill-icons';
-import { art, family, sport, tattoo, travel } from 'src/assets/icons/interest-icons';
+import { Component } from '@angular/core';
+import { FooterComponent } from './core/footer/footer.component';
+import { HeaderComponent } from './core/header/header.component';
+import { EducationComponent } from './shared/education/education.component';
+import { PortfolioComponent } from './shared/portfolio/portfolio.component';
+import { ResponsibilitiesComponent } from './shared/responsibilities/responsibilities.component';
+import { SkillsComponent } from './shared/skills/skills.component';
 
 @Component({
-  selector: 'app-root',
-  templateUrl: './app.component.html',
-  styleUrls: ['./app.component.scss']
+    standalone: true,
+    selector: 'app-root',
+    templateUrl: './app.component.html',
+    styleUrls: ['./app.component.scss'],
+    imports: [
+        HeaderComponent,
+        FooterComponent,
+        EducationComponent,
+        SkillsComponent,
+        ResponsibilitiesComponent,
+        PortfolioComponent,
+        // InterestsComponent
+      ],
+
 })
-export class AppComponent implements OnInit {
+export class AppComponent {
   title = 'CV';
-
-  constructor (private iconService: IconsSingleService) {}
-
-  ngOnInit () {
-    this.initIcons();
-  }
-
-  private initIcons(): void {
-    this.iconService.add("html", htmlIcon);
-    this.iconService.add("css", cssIcon);
-    this.iconService.add("scss", scssIcon);
-    this.iconService.add("js", javaScriptIcon);
-    this.iconService.add("ts", typeScriptIcon);
-    this.iconService.add("wp", webpackIcon);
-    this.iconService.add("git", gitHubIcon);
-    this.iconService.add("figma", figmaIcon);
-    this.iconService.add("ps", photoShopIcon);
-    this.iconService.add("angular", angularIcon);
-    this.iconService.add("family", family);
-    this.iconService.add("travel", travel);
-    this.iconService.add("tattoo", tattoo);
-    this.iconService.add("art", art);
-    this.iconService.add("sport", sport);
-    this.iconService.add("taiga", taiga);
-    this.iconService.add("material", material);
-  }
-
 }

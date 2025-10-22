@@ -1,4 +1,4 @@
-@import "src/styles/class.scss";
+@use "class" as *;
 
 :host {
   position: relative;
@@ -69,8 +69,8 @@
 }
 
 .title-icon {
-  width: 6rem;
-  height: 6rem;
+  --ui-kit-icon-width: 6rem;
+  --ui-kit-icon-height: 6rem;
   background-position: center;
   background-repeat: no-repeat;
   background-size: contain;

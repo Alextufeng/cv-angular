@@ -1,4 +1,4 @@
-@import "src/styles/mixins.scss";
+@use "mixins" as *;
 
 %hero-style {
   @include typography("Roboto", normal, 400, 6.4rem, 120%, var(--white));

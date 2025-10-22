@@ -1,4 +1,4 @@
-@import "src/styles/class.scss";
+@use "class" as *;
 
 :host {
   .wrapper {
@@ -46,29 +46,22 @@
       flex: 1;
     }
 
-    .item-title {
-      display: flex;
-      align-items: center;
-      gap: 2rem;
-
-      .material-icons {
-        font-size: 2rem;
+    .item {
+      &-title {
+        display: flex;
+        align-items: center;
+        gap: 2rem;
       }
 
-      .material-symbols-outlined {
-        padding: 0.6rem;
-        border-radius: 50%;
-        font-size: 2rem;
+      &-icon {
         color: var(--dark-grey);
-        transition: all 0.3s;
-        box-shadow: 0px 0px 4px 4px var(--grey-p);
-
-        -moz-user-select: none;
-        -o-user-select: none;
-        -khtml-user-select: none;
-        -webkit-user-select: none;
         user-select: none;
+        transition: transform 0.3s;
       }
+    }
+
+    &:hover .item-icon {
+      transform: scale(1.1);
     }
 
     h3 {
@@ -107,17 +100,11 @@
       flex-flow: row wrap;
       justify-content: space-around;
 
-      & .item-title {
-        display: flex;
-        align-items: center;
-        gap: 1rem;
-
-        .material-icons {
-          font-size: 1.6rem;
-        }
-
-        & .material-symbols-outlined {
-          font-size: 1.6rem;
+      & .item{
+        &-title {
+          display: flex;
+          align-items: center;
+          gap: 1rem;
         }
       }
 
@@ -132,15 +119,9 @@
       padding: 0.6rem;
       margin-bottom: 1rem;
 
-      & .item-title {
-        gap: 0.8rem;
-
-        .material-icons {
-          font-size: 1.4rem;
-        }
-
-        & .material-symbols-outlined {
-          font-size: 1.4rem;
+      & .item{
+        &-title {
+          gap: 0.8rem;
         }
       }
 

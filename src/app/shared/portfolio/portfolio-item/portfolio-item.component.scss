@@ -1,4 +1,4 @@
-@import "src/styles/class.scss";
+@use "class" as *;
 
 :host {
   background-color: var(--white);

@@ -1,4 +1,4 @@
-@import "src/styles/class.scss";
+@use "class" as *;
 
 .wrapper {
   display: flex;
@@ -46,10 +46,13 @@
 
 .rsschool {
   background-image: var(--school);
+  border-bottom: 1px solid var(--grey-p);
+  border-bottom: 1px solid var(--grey-p);
 }
 
 .efset {
   background-image: var(--english);
+  border-bottom: 1px solid var(--grey-p);
 }
 
 .item {
@@ -70,23 +73,18 @@
     flex: 1;
   }
 
-  .item-title {
-    display: flex;
-    align-items: center;
-    gap: 2rem;
+  .item {
+    &-title {
+        display: flex;
+        align-items: center;
+        gap: 2rem;
+      }
 
-    .material-symbols-outlined {
-      padding: 1rem;
-      border-radius: 50%;
-      font-size: 4rem;
+    &-icon {
+      // padding: 8px;
       color: var(--dark-grey);
-      transition: all 0.3s;
-
-      -moz-user-select: none;
-      -o-user-select: none;
-      -khtml-user-select: none;
-      -webkit-user-select: none;
       user-select: none;
+      transition: transform 0.3s;
     }
   }
 
@@ -101,16 +99,16 @@
     text-align: center;
   }
 
-  &:hover .material-symbols-outlined,
+  &:hover .item-icon,
   &:hover .rsschool,
   &:hover .efset {
-    box-shadow: 0px 0px 8px 8px var(--grey-p);
+    transform: scale(1.1);
   }
 
-  &:active .material-symbols-outlined,
+  &:hover .item-icon,
   &:active .rsschool,
   &:active .efset {
-    box-shadow: 0px 0px 4px 2px var(--grey-p);
+    transform: scale(1.1);
   }
 
   span {

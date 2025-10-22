@@ -1,15 +1,15 @@
 :root {
-  --hero-bg: url("~src/assets/bg-images/hero-bg.jpg");
-  --interests-bg: url("~src/assets/bg-images/interests-bg.jpg");
-  --skills-bg: url("~src/assets/bg-images/skills-bg.jpg");
-  --map-bg: url("~src/assets/bg-images/world.svg");
+  --hero-bg: url("/assets/bg-images/hero-bg.jpg");
+  --interests-bg: url("/assets/bg-images/interests-bg.jpg");
+  --skills-bg: url("/assets/bg-images/skills-bg.jpg");
+  --map-bg: url("/assets/bg-images/world.svg");
 
-  --family-bg: url("~src/assets/interests/family.jpg");
-  --travel-bg: url("~src/assets/interests/travel.jpg");
-  --tattoo-bg: url("~src/assets/interests/tattoo.jpg");
-  --art-bg: url("~src/assets/interests/art.jpg");
-  --sport-bg: url("~src/assets/interests/sport.jpg");
+  --family-bg: url("/assets/interests/family.jpg");
+  --travel-bg: url("/assets/interests/travel.jpg");
+  --tattoo-bg: url("/assets/interests/tattoo.jpg");
+  --art-bg: url("/assets/interests/art.jpg");
+  --sport-bg: url("/assets/interests/sport.jpg");
 
-  --english: url("~src/assets/education/ef-set.svg");
-  --school: url("~src/assets/education/rs-school.png");
+  --english: url("/assets/education/ef-set.svg");
+  --school: url("/assets/education/rs-school.png");
 }

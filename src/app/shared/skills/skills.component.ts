@@ -1,14 +1,14 @@
 import { Component } from '@angular/core';
 import { CommonModule } from '@angular/common';
-import { MatIconModule } from '@angular/material/icon';
+import { IconComponent, Icons } from 'src/app/core/ui-kit/icon';
 
 @Component({
-  selector: 'app-skills',
-  standalone: true,
-  imports: [CommonModule, MatIconModule],
-  templateUrl: './skills.component.html',
-  styleUrls: ['./skills.component.scss']
+    standalone: true,
+    selector: 'app-skills',
+    imports: [CommonModule, IconComponent],
+    templateUrl: './skills.component.html',
+    styleUrls: ['./skills.component.scss']
 })
 export class SkillsComponent {
-
+  public readonly Icons = Icons;
 }

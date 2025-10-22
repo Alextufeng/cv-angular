@@ -1,29 +1,24 @@
+import { CommonModule } from '@angular/common';
 import {
   ChangeDetectionStrategy,
   ChangeDetectorRef,
   Component,
   DestroyRef,
-  Input,
   OnInit,
-  Output,
-  ViewChild,
   ViewContainerRef,
-  ViewRef,
-  inject,
+  inject
 } from '@angular/core';
-import { CommonModule } from '@angular/common';
 import { InterestsItemComponent } from './interests-item/interests-item.component';
-import { InterestsService } from './services/interests.service';
 import { InterestsItem } from './models/models';
-import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
+import { InterestsService } from './services/interests.service';
 
 @Component({
-  selector: 'app-interests',
-  standalone: true,
-  imports: [CommonModule, InterestsItemComponent],
-  templateUrl: './interests.component.html',
-  styleUrls: ['./interests.component.scss'],
-  changeDetection: ChangeDetectionStrategy.Default,
+    standalone: true,
+    selector: 'app-interests',
+    imports: [CommonModule, InterestsItemComponent],
+    templateUrl: './interests.component.html',
+    styleUrls: ['./interests.component.scss'],
+    changeDetection: ChangeDetectionStrategy.Default
 })
 export class InterestsComponent implements OnInit {
   public item?: InterestsItem;

@@ -5,11 +5,11 @@ import { PortfolioService } from './services/portfolio.service';
 import { PortfolioItemComponent } from './portfolio-item/portfolio-item.component';
 
 @Component({
-  selector: 'app-portfolio',
-  standalone: true,
-  imports: [CommonModule, PortfolioItemComponent],
-  templateUrl: './portfolio.component.html',
-  styleUrls: ['./portfolio.component.scss'],
+    standalone: true,
+    selector: 'app-portfolio',
+    imports: [CommonModule, PortfolioItemComponent],
+    templateUrl: './portfolio.component.html',
+    styleUrls: ['./portfolio.component.scss']
 })
 export class PortfolioComponent implements OnInit {
   public portfolioList: PortfolioItem[] = [];

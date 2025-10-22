@@ -1,4 +1,4 @@
-@import "src/styles/class.scss";
+@use "class" as *;
 
 :host {
   width: 100%;
@@ -65,11 +65,7 @@
 }
 
 i {
-  font-size: 4rem;
-  background-repeat: no-repeat;
-  background-position: center;
-  background-size: contain;
-  transition: all 0.3s;
+  transition: color 0.3s;
   color: var(--dark-h3);
 }
 
@@ -89,10 +85,6 @@ i {
   &:hover {
     background-color: var(--dark-h3);
     color: var(--white);
-
-    & i {
-      color: var(--white);
-    }
   }
 }
 
@@ -129,10 +121,6 @@ i {
     gap: 0.4rem;
     padding: 0.4rem;
     letter-spacing: 0rem;
-    font-size: 1rem;
-  }
-
-  i {
     font-size: 1rem;
   }
 }

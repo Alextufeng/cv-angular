@@ -1,0 +1,10 @@
+:host {
+  // display: inline-block;
+  width: var(--ui-kit-icon-width, 24px);
+  height: var(--ui-kit-icon-height, 24px);
+
+  .app_icon {
+    width: 100%;
+    height: 100%;
+  }
+}

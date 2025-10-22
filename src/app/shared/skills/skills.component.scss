@@ -1,4 +1,4 @@
-@import "src/styles/class.scss";
+@use "class" as *;
 
 :host {
   width: 100%;
@@ -82,8 +82,8 @@
 }
 
 .skill-item__icon {
-  width: 4rem;
-  height: 4rem;
+  --ui-kit-icon-width: 4rem;
+  --ui-kit-icon-height: 4rem;
 }
 
 .skill-content {
