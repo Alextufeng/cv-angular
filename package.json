@@ -43,5 +43,8 @@
     "tmp": "^0.2.4",
     "typescript": "~5.8.3",
     "webpack-dev-server": "^5.2.1"
+  },
+  "overrides": {
+    "rollup": ">=4.59.0"
   }
 }
