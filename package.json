@@ -10,15 +10,15 @@
   },
   "private": true,
   "dependencies": {
-    "@angular/animations": "^19.2.15",
+    "@angular/animations": "^19.2.19",
     "@angular/cdk": "^19.2.19",
-    "@angular/common": "^19.2.15",
-    "@angular/compiler": "^19.2.15",
-    "@angular/core": "^19.2.15",
-    "@angular/forms": "^19.2.15",
-    "@angular/platform-browser": "^19.2.15",
-    "@angular/platform-browser-dynamic": "^19.2.15",
-    "@angular/router": "^19.2.15",
+    "@angular/common": "^19.2.19",
+    "@angular/compiler": "^19.2.19",
+    "@angular/core": "^19.2.19",
+    "@angular/forms": "^19.2.19",
+    "@angular/platform-browser": "^19.2.19",
+    "@angular/platform-browser-dynamic": "^19.2.19",
+    "@angular/router": "^19.2.19",
     "lucide-angular": "^0.546.0",
     "rxjs": "~7.8.0",
     "tslib": "^2.3.0",
@@ -26,8 +26,8 @@
   },
   "devDependencies": {
     "@angular-devkit/build-angular": "^19.2.19",
-    "@angular/cli": "^19.2.19",
-    "@angular/compiler-cli": "^19.2.15",
+    "@angular/cli": "^21.2.0",
+    "@angular/compiler-cli": "^19.2.19",
     "@types/jasmine": "~4.3.0",
     "brace-expansion": "^2.0.2",
     "esbuild": "^0.25.0",
@@ -39,12 +39,12 @@
     "karma-jasmine": "~5.1.0",
     "karma-jasmine-html-reporter": "~2.0.0",
     "on-headers": "^1.1.0",
-    "serialize-javascript": "^6.0.2",
     "tmp": "^0.2.4",
     "typescript": "~5.8.3",
     "webpack-dev-server": "^5.2.1"
   },
   "overrides": {
-    "rollup": ">=4.59.0"
+    "rollup": ">=4.59.0",
+    "serialize-javascript": ">=7.0.3"
   }
 }
