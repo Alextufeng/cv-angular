@@ -11,7 +11,7 @@ export const PORTFOLIO_DATA = [
     title: 'Gulf Security',
     image: 'assets/screenshots/gulfsecurity.jpg',
     about: 'Gulf Security Page',
-    link: 'https://gulf-security-fr.netlify.app/',
+    link: 'https://gulf-security.netlify.app/',
   },
   {
     id: '03',
