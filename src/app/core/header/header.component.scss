@@ -35,13 +35,21 @@
 }
 
 .hero-content {
-  width: 50%;
+  width: 54%;
 
   &-title {
-    @extend %hero-style;
+    display: flex;
+    flex-direction: column;
+    padding-left: 100px;
 
-    & span {
+    .name {
+      @extend %hero-style;
+    }
+
+    .surname {
       @extend %hero-title-style;
+
+      padding-left: 60px;
     }
   }
 
@@ -68,7 +76,7 @@
 }
 
 .hero-image {
-  width: 50%;
+  width: 46%;
   height: auto;
   object-fit: contain;
 }
@@ -82,10 +90,15 @@
     width: 100%;
 
     &-title {
-      font-size: 3rem;
-      line-height: 120%;
+      padding-left: 40px;
 
-      & span {
+      .name {
+        font-size: 3rem;
+        line-height: 120%;
+      }
+
+      .surname {
+        padding-left: 40px;
         font-size: 3.6rem;
         line-height: 120%;
       }

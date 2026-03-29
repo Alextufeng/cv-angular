@@ -1,19 +1,20 @@
 export const ResponsibilitiesData = {
-  title: "My responsibilities",
-  subtitle: "Here are the key tasks and duties I am responsible for in my role.",
+  title: 'Key Achievements & Impact',
+  subtitle:
+    'Contributions that delivered real business value and improved team efficiency.',
   items: [
-    "Develop and maintain web applications using Angular, JavaScript, and TypeScript.",
-    "Implement UI components with Material UI and Taiga UI libraries.",
-    "Utilize RxJS for reactive programming and managing asynchronous data streams.",
-    "Collaborate with cross-functional teams, including QA engineers, designers, and back-end developers (PHP and .NET).",
-    "Participate in code reviews to ensure code quality and adherence to best practices.",
-    "Follow Agile methodologies, specifically Scrum, to manage project timelines and deliverables.",
-    "Manage tasks and workflows using Jira and Git-flow.",
-    "Mentor and support junior developers, providing guidance and feedback to help them grow within the company.",
-    "Present project updates and technical concepts to stakeholders and decision-makers.",
-    "Ensure high-quality code through thorough testing and debugging.",
-    "Maintain effective communication within the team and across departments.",
-    "Adapt to multitasking and manage multiple projects simultaneously.",
-    "Continuously improve skills and stay updated with the latest industry trends and technologies."
-  ]
+    'Contributed to architecture improvements of multiple enterprise Angular applications, modernizing tech stack by upgrading libraries and dependencies to align with current development standards and best practices.',
+    'Developed and maintained comprehensive unit tests for critical application modules, achieving stakeholder-defined code coverage targets and establishing quality standards that reduced production bugs.',
+    'Optimized application bundle size using tree-shaking, dynamic imports, and lazy loading, significantly improving page load times and overall user experience.',
+    'Served as a resource manager, supporting team members at various career stages — from helping newcomers adapt to the company culture to guiding colleagues in defining career development goals and growth paths.',
+    'Built reusable component library with Material UI and Taiga UI, accelerating new feature development and ensuring consistent UX across multiple projects.',
+    'Actively implemented and utilized reactive data architecture with RxJS and Angular Signals, improving application performance and reducing memory leaks through proper state and subscription management.',
+    'Facilitated effective collaboration between QA, Design, and Backend teams (PHP, .NET, Java), streamlining communication workflows and accelerating feature delivery.',
+    'Established comprehensive code review process that decreased merge conflicts and improved overall code quality across the team.',
+    'Participated in Agile/Scrum ceremonies, contributing to sprint planning, daily standups, and retrospectives to improve team velocity and delivery predictability.',
+    'Utilized Git-flow branching strategy and CI/CD pipelines for releases and building test environments for QA engineers and designers.',
+    'Mentored junior developers through pair programming, code reviews, and knowledge sharing sessions, helping them grow their technical skills and integrate effectively into the team.',
+    'Presented technical solutions and project updates to stakeholders, providing clear explanations of complex concepts to support decision-making.',
+    'Actively participated in development and releases of multiple concurrent projects while maintaining quality standards and delivering milestones on schedule.',
+  ],
 };

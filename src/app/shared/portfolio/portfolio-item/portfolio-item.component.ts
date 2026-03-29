@@ -3,11 +3,11 @@ import { CommonModule } from '@angular/common';
 import { PortfolioItem } from '../models/models';
 
 @Component({
-    standalone: true,
-    selector: 'app-portfolio-item',
-    imports: [CommonModule],
-    templateUrl: './portfolio-item.component.html',
-    styleUrls: ['./portfolio-item.component.scss']
+  standalone: true,
+  selector: 'app-portfolio-item',
+  imports: [CommonModule],
+  templateUrl: './portfolio-item.component.html',
+  styleUrls: ['./portfolio-item.component.scss'],
 })
 export class PortfolioItemComponent implements OnInit {
   @Input() public portfolioItem!: PortfolioItem;
