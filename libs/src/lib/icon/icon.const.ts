@@ -8,6 +8,7 @@ export enum Icons {
   GITHUB = 'github',
   FIGMA = 'figma',
   PHOTOSHOP = 'photoshop',
+  VUE = 'vue',
   ANGULAR = 'angular',
   TAIGA = 'taiga',
   MATERIAL = 'material',
@@ -15,5 +16,5 @@ export enum Icons {
   TRAVEL = 'travel',
   TATTOO = 'tattoo',
   ART = 'art',
-  SPORT = 'sport'
+  SPORT = 'sport',
 }

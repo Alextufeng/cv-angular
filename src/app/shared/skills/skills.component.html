@@ -2,61 +2,20 @@
   <div class="title">
     <h2>Technical Skills</h2>
     <p>
-      Modern frontend technologies and tools I use to build scalable, performant applications that deliver business value.
+      Modern frontend technologies and tools I use to build scalable, performant
+      applications that deliver business value.
     </p>
   </div>
   <div class="skill-content">
-    <div class="content-column">
-      <div class="skill-item">
-        <ui-icon [iconName]="Icons.HTML" class="skill-item__icon"></ui-icon>
-        <p>HTML</p>
+    @for (block of skillColumns; track block.id) {
+      <div class="content-column">
+        @for (skill of block.column; track skill.id) {
+          <div class="skill-item">
+            <ui-icon [iconName]="skill.icon" class="skill-item__icon"></ui-icon>
+            <p>{{ skill.name }}</p>
+          </div>
+        }
       </div>
-      <div class="skill-item">
-        <ui-icon [iconName]="Icons.CSS" class="skill-item__icon"></ui-icon>
-        <p>CSS</p>
-      </div>
-      <div class="skill-item">
-        <ui-icon [iconName]="Icons.SCSS" class="skill-item__icon"></ui-icon>
-        <p>SCSS</p>
-      </div>
-      <div class="skill-item">
-        <ui-icon [iconName]="Icons.JS" class="skill-item__icon"></ui-icon>
-        <p>JavaScript</p>
-      </div>
-      <div class="skill-item">
-        <ui-icon [iconName]="Icons.TS" class="skill-item__icon"></ui-icon>
-        <p>TypeScript</p>
-      </div>
-      <div class="skill-item">
-        <ui-icon [iconName]="Icons.TAIGA" class="skill-item__icon"></ui-icon>
-        <p>Taiga UI</p>
-      </div>
-    </div>
-    <div class="content-column">
-      <div class="skill-item">
-        <ui-icon [iconName]="Icons.WEBPACK" class="skill-item__icon"></ui-icon>
-        <p>Webpack</p>
-      </div>
-      <div class="skill-item">
-        <ui-icon [iconName]="Icons.GITHUB" class="skill-item__icon"></ui-icon>
-        <p>GitHub</p>
-      </div>
-      <div class="skill-item">
-        <ui-icon [iconName]="Icons.FIGMA" class="skill-item__icon"></ui-icon>
-        <p>Figma</p>
-      </div>
-      <div class="skill-item">
-        <ui-icon [iconName]="Icons.PHOTOSHOP" class="skill-item__icon"></ui-icon>
-        <p>PhotoShop</p>
-      </div>
-      <div class="skill-item">
-        <ui-icon [iconName]="Icons.ANGULAR" class="skill-item__icon"></ui-icon>
-        <p>Angular</p>
-      </div>
-      <div class="skill-item">
-        <ui-icon [iconName]="Icons.MATERIAL" class="skill-item__icon"></ui-icon>
-        <p>Material UI</p>
-      </div>
-    </div>
+    }
   </div>
 </div>

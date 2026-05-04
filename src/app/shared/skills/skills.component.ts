@@ -1,14 +1,15 @@
 import { Component } from '@angular/core';
-import { CommonModule } from '@angular/common';
-import { IconComponent, Icons } from '@cv/ui';
+import { IconComponent } from '@cv/ui';
+import { SKILLS_DATA } from './data/data';
+import { SkillColumn } from './models/models';
 
 @Component({
   standalone: true,
   selector: 'app-skills',
-  imports: [CommonModule, IconComponent],
   templateUrl: './skills.component.html',
   styleUrls: ['./skills.component.scss'],
+  imports: [IconComponent],
 })
 export class SkillsComponent {
-  public readonly Icons = Icons;
+  public readonly skillColumns: SkillColumn[] = SKILLS_DATA;
 }
