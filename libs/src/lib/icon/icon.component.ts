@@ -4,7 +4,7 @@ import { Icons } from './icon.const';
 
 @Component({
   standalone: true,
-  selector: 'app-icon',
+  selector: 'ui-icon',
   templateUrl: './icon.component.html',
   styleUrls: ['./icon.component.scss'],
 })

@@ -10,15 +10,27 @@ import {
   LucideIconSize,
   LucideStrokeWidth,
 } from './lucide-icons.const';
-import { LucideIconModule } from './lucide-icon.module';
+import { LUCIDE_ICONS_CONFIG } from './lucide-icon.config';
+import {
+  LUCIDE_ICONS,
+  LucideAngularModule,
+  LucideIconProvider,
+} from 'lucide-angular';
 
 @Component({
   standalone: true,
-  selector: 'app-lucide-icon',
+  selector: 'ui-lucide-icon',
   templateUrl: './lucide-icon.component.html',
   styleUrl: './lucide-icon.component.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,
-  imports: [LucideIconModule],
+  providers: [
+    {
+      provide: LUCIDE_ICONS,
+      useValue: new LucideIconProvider(LUCIDE_ICONS_CONFIG),
+      multi: true,
+    },
+  ],
+  imports: [LucideAngularModule],
 })
 export class LucideIconComponent {
   @Input() public iconName: LucideIcons | string = '';
