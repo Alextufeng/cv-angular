@@ -1,6 +1,6 @@
 <a class="item" href="{{ this.portfolioItem().link }}" target="_blank">
   <div class="item-title">
-    <p>&#8226; {{ this.portfolioItem().id }} &#8226;</p>
+    <p>&#8226; {{ this.itemIndex() }} &#8226;</p>
     <p>{{ this.portfolioItem().title }}</p>
   </div>
   <img [src]="this.portfolioItem().image" alt="item" />

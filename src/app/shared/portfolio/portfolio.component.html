@@ -7,8 +7,8 @@
     </p>
   </div>
   <div class="portfolio-content">
-    @for (item of portfolioList; track item.id) {
-      <app-portfolio-item [portfolioItem]="item"></app-portfolio-item>
+    @for (item of portfolioList; track item.id; let i = $index) {
+      <app-portfolio-item [portfolioItem]="item" [index]="i"></app-portfolio-item>
     }
   </div>
 </div>

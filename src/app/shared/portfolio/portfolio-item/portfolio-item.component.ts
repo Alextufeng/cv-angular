@@ -1,4 +1,4 @@
-import { Component, input } from '@angular/core';
+import { Component, computed, input } from '@angular/core';
 import { PortfolioItem } from '../models/models';
 
 @Component({
@@ -10,4 +10,11 @@ import { PortfolioItem } from '../models/models';
 })
 export class PortfolioItemComponent {
   public readonly portfolioItem = input.required<PortfolioItem>();
+  public readonly index = input.required<number>();
+
+  protected readonly itemIndex = computed(() => {
+    const index = this.index() + 1;
+
+    return index < 10 ? `0${index}` : `${index}`;
+  });
 }
