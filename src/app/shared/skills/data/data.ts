@@ -22,7 +22,7 @@ export const SKILLS_DATA: SkillColumn[] = [
       { id: 1, icon: Icons.GITHUB, name: 'GitHub' },
       { id: 2, icon: Icons.GITLAB, name: 'GitLab' },
       { id: 3, icon: Icons.WEBPACK, name: 'Webpack' },
-      { id: 4, icon: Icons.NX, name: 'Nx (Monorepo)' },
+      { id: 4, icon: Icons.NX, name: 'Monorepo' },
       { id: 5, icon: Icons.RXJS, name: 'RxJS' },
       { id: 6, icon: Icons.NGRX, name: 'NgRx' },
       { id: 7, icon: Icons.WEB_SOCKET, name: 'WebSocket' },
