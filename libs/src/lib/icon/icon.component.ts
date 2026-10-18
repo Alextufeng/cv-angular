@@ -1,4 +1,4 @@
-import { Component, computed, input } from '@angular/core';
+import { Component, Signal, computed, input } from '@angular/core';
 
 import { Icons } from './icon.const';
 
@@ -11,7 +11,7 @@ import { Icons } from './icon.const';
 export class IconComponent {
   public readonly iconName = input<Icons | string>('');
 
-  public readonly iconPath_ = computed(() => {
+  public readonly iconPath_: Signal<string> = computed(() => {
     return `/assets/icons/icons-sprite.svg#${this.iconName()}`;
   });
 }
