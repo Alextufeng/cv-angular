@@ -1,10 +1,10 @@
-<a class="item" href="{{ link }}" target="_blank">
+<a class="item" href="{{ this.portfolioItem().link }}" target="_blank">
   <div class="item-title">
-    <p>&#8226; {{ id }} &#8226;</p>
-    <p>{{ title }}</p>
+    <p>&#8226; {{ this.itemIndex() }} &#8226;</p>
+    <p>{{ this.portfolioItem().title }}</p>
   </div>
-  <img [src]="image" alt="item" />
+  <img [src]="this.portfolioItem().image" alt="item" />
   <div class="item-desc">
-    <p>&#9675; {{ about }} &#9675;</p>
+    <p>&#9675; {{ this.portfolioItem().about }} &#9675;</p>
   </div>
 </a>

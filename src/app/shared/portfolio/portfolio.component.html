@@ -2,13 +2,13 @@
   <div class="title">
     <h2>My portfolio</h2>
     <p>
-      Collection of educational projects and pet applications that I created while learning frontend development.
+      Collection of educational projects and pet applications that I created
+      while learning frontend development.
     </p>
   </div>
   <div class="portfolio-content">
-    <app-portfolio-item
-      *ngFor="let item of portfolioList"
-      [portfolioItem]="item"
-    ></app-portfolio-item>
+    @for (item of portfolioList; track item.id; let i = $index) {
+      <app-portfolio-item [portfolioItem]="item" [index]="i"></app-portfolio-item>
+    }
   </div>
 </div>

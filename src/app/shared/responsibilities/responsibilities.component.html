@@ -1,16 +1,21 @@
 <div class="wrapper">
   <div class="title">
-    <h2>{{responsibilitiesData.title}}</h2>
-    <p>{{responsibilitiesData.subtitle}}</p>
+    <h2>{{ responsibilitiesData.title }}</h2>
+    <p>{{ responsibilitiesData.subtitle }}</p>
   </div>
   <div class="content">
-    <div *ngFor="let item of responsibilitiesData.items" class="item">
-      <div class="item-content">
-        <div class="item-title">
-          <app-lucide-icon class="item-icon" [iconName]="LucideIcons.CIRCLE_CHECK_BIG"></app-lucide-icon>
-          <h3>{{item}}</h3>
+    @for (item of responsibilitiesData.column; track item.id) {
+      <div class="item">
+        <div class="item-content">
+          <div class="item-title">
+            <ui-lucide-icon
+              class="item-icon"
+              [iconName]="LucideIcons.CIRCLE_CHECK_BIG"
+            ></ui-lucide-icon>
+            <h3>{{ item.description }}</h3>
+          </div>
         </div>
       </div>
-    </div>
+    }
   </div>
 </div>

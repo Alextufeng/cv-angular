@@ -1,22 +1,15 @@
-import { Component, OnInit, inject } from '@angular/core';
-import { CommonModule } from '@angular/common';
+import { Component } from '@angular/core';
+import { PORTFOLIO_DATA } from './data/data';
 import { PortfolioItem } from './models/models';
-import { PortfolioService } from './services/portfolio.service';
 import { PortfolioItemComponent } from './portfolio-item/portfolio-item.component';
 
 @Component({
-    standalone: true,
-    selector: 'app-portfolio',
-    imports: [CommonModule, PortfolioItemComponent],
-    templateUrl: './portfolio.component.html',
-    styleUrls: ['./portfolio.component.scss']
+  standalone: true,
+  selector: 'app-portfolio',
+  templateUrl: './portfolio.component.html',
+  styleUrls: ['./portfolio.component.scss'],
+  imports: [PortfolioItemComponent],
 })
-export class PortfolioComponent implements OnInit {
-  public portfolioList: PortfolioItem[] = [];
-
-  public portfolioService = inject(PortfolioService);
-
-  ngOnInit(): void {
-    this.portfolioList = this.portfolioService.getData();
-  }
+export class PortfolioComponent {
+  public portfolioList: PortfolioItem[] = PORTFOLIO_DATA;
 }
